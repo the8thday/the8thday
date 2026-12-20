@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="286" viewBox="0 0 1200 286" role="img" aria-labelledby="title">
+<title id="title">Cong Liu · Bioinformatics and AI for science</title>
+<style>@media (prefers-color-scheme: dark) { .paper {fill:#291f3c} .eight {stroke:#5d497c} .name {fill:#f5efff} .subtitle {fill:#cfc2e3} }</style>
+<defs><clipPath id="clip"><rect width="1200" height="286" rx="16"/></clipPath></defs>
+<g clip-path="url(#clip)">
+<rect class="paper" width="1200" height="286" fill="#eee9f8"/>
+<g class="eight" transform="translate(958 137) rotate(28)" stroke="#c6b5e6" stroke-width="1.4" fill="none">
+<path d="M0 0 C-214.0 -95 -156.0 -238.0 0 -238.0 C156.0 -238.0 210.0 -84 0 0 C-234.0 90 -190.0 264.0 0 264.0 C190.0 264.0 230.0 99 0 0Z"/>
+<path d="M0 0 C-209.0 -95 -151.0 -233.0 0 -233.0 C151.0 -233.0 205.0 -84 0 0 C-229.0 90 -185.0 259.0 0 259.0 C185.0 259.0 225.0 99 0 0Z"/>
+<path d="M0 0 C-204.0 -95 -146.0 -228.0 0 -228.0 C146.0 -228.0 200.0 -84 0 0 C-224.0 90 -180.0 254.0 0 254.0 C180.0 254.0 220.0 99 0 0Z"/>
+<path d="M0 0 C-199.0 -95 -141.0 -223.0 0 -223.0 C141.0 -223.0 195.0 -84 0 0 C-219.0 90 -175.0 249.0 0 249.0 C175.0 249.0 215.0 99 0 0Z"/>
+<path d="M0 0 C-194.0 -95 -136.0 -218.0 0 -218.0 C136.0 -218.0 190.0 -84 0 0 C-214.0 90 -170.0 244.0 0 244.0 C170.0 244.0 210.0 99 0 0Z"/>
+<path d="M0 0 C-189.0 -95 -131.0 -213.0 0 -213.0 C131.0 -213.0 185.0 -84 0 0 C-209.0 90 -165.0 239.0 0 239.0 C165.0 239.0 205.0 99 0 0Z"/>
+<path d="M0 0 C-184.0 -95 -126.0 -208.0 0 -208.0 C126.0 -208.0 180.0 -84 0 0 C-204.0 90 -160.0 234.0 0 234.0 C160.0 234.0 200.0 99 0 0Z"/>
+<path d="M0 0 C-179.0 -95 -121.0 -203.0 0 -203.0 C121.0 -203.0 175.0 -84 0 0 C-199.0 90 -155.0 229.0 0 229.0 C155.0 229.0 195.0 99 0 0Z"/>
+<path d="M0 0 C-174.0 -95 -116.0 -198.0 0 -198.0 C116.0 -198.0 170.0 -84 0 0 C-194.0 90 -150.0 224.0 0 224.0 C150.0 224.0 190.0 99 0 0Z"/>
+</g>
+<text class="name" x="64" y="160" font-family="Georgia,Times New Roman,serif" font-size="121" letter-spacing="-5" fill="#362552">Cong Liu</text>
+<text class="subtitle" x="70" y="226" font-family="Arial,Helvetica,sans-serif" font-size="31" fill="#605076">Bioinformatics &amp; AI for science</text>
+</g>
+</svg>
