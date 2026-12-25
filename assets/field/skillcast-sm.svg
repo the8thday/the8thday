@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="316" height="111" viewBox="0 0 316 111"><style>:root{--bg:#fff1e6;--title:#182b39;--body:#334955;--tone:#994324;--plot:#d06b41}@media(prefers-color-scheme:dark){:root{--bg:#322622;--title:#fffaf1;--body:#d2dae2;--tone:#ffaf7a;--plot:#d06b41}}</style><rect width="316" height="111" rx="8" fill="var(--bg)"/><g transform="translate(13 14) scale(.72)"><g stroke="var(--tone)" stroke-linejoin="round" stroke-width="2">
+<path d="M6 41L41 23L76 41L41 60Z" fill="#6796a4"/>
+<path d="M6 30L41 12L76 30L41 49Z" fill="#ef995e"/>
+<path d="M6 19L41 1L76 19L41 38Z" fill="var(--bg)"/>
+<path d="M40 9Q42 18 56 19Q42 20 40 30Q39 20 25 19Q39 18 40 9Z" fill="var(--plot)" stroke="none"/>
+</g></g><text x="86" y="24" font-family="Helvetica Neue,Arial,sans-serif" font-size="13" fill="var(--tone)" >macOS · Agent Skills</text><text x="85" y="52" font-family="Helvetica Neue,Arial,sans-serif" font-size="22" fill="var(--title)" font-weight="700" letter-spacing="-.6">Skillcast</text><g transform="translate(285 33)" stroke="var(--tone)" stroke-width="1.5" fill="none"><rect y="6" width="12" height="9" rx="2"/><path d="M2 6V4a4 4 0 0 1 8 0v2M6 9v3"/></g><text x="16" y="90" font-family="Helvetica Neue,Arial,sans-serif" font-size="13.5" fill="var(--body)" >Organize skills and track usage limits.</text></svg>
