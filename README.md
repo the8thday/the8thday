@@ -1,8 +1,16 @@
 <a href="https://dibatian.com/"><img src="assets/day8/sky.svg" width="100%" alt="Cong Liu · The8thDay · Bioinformatics and AI for science" /></a>
 
-I build **AI agents for biomedical research**. I work on single-cell analysis and medical statistics, and I’m exploring how AI can help design proteins and antibodies.
+### Biology meets code.
 
-我在[第八天的大问题](https://dibatian.com/)写研究笔记。比如，单细胞图里一个点的大小，究竟能告诉我们什么？
+I work at the intersection of **bioinformatics, medical statistics, and AI-assisted scientific analysis**. I build analysis workflows and tools that connect biological questions with code, interpretable results, and reproducible reports.
+
+My interests also include **AI-assisted protein and antibody design**, especially how sequence and structure models can inform design decisions and how experimental data can help evaluate those decisions.
+
+我在药企做生物信息学研究，用计算和统计方法分析基因表达数据，也在探索 **AI 辅助药物发现（AIDD）**。在蛋白质和抗体设计中，我尤其关心模型给出的建议能否经得起实验检验。更多研究笔记见[第八天的大问题](https://dibatian.com/)。
+
+**Explore biology** — bulk RNA-seq, single-cell and spatial transcriptomics.<br />
+**Make methods explicit** — statistical analysis for antibody and biologics research.<br />
+**Build with agents** — turn analysis workflows into reusable scientific tools.
 
 ## Selected projects
 
