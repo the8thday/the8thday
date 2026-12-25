@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="184" viewBox="0 0 615 276" role="img">
+<title>AgenticPrism — Statistical workflows with saved evidence.</title>
+<style>:root{--paper:#f6f2ff;--ink:#291e46;--sub:#604e82;--accent:#7044b3;--hair:#ded5f2;--mist:#b599ed;--peach:#e187aa;--iris:#8961dc;--violet:#6534be;--blue:#6262ca;--card:#faf8ff;--cloud:#efe7fc;--dot:#b287ea;--amber:#df8761}
+@media(prefers-color-scheme:dark){:root{--paper:#201936;--ink:#f4efff;--sub:#c3b7df;--accent:#c6a1ff;--hair:#463960;--mist:#9569cb;--peach:#ed9aa9;--iris:#b997fb;--violet:#a78ae5;--blue:#8b93ff;--card:#1a1729;--cloud:#372755;--dot:#a784e3;--amber:#efaa86}.day-star{display:none}.moon{display:inline}.aura{opacity:.35}}
+</style>
+<rect x="1" y="1" width="613" height="274" rx="19" fill="var(--card)" stroke="var(--hair)" stroke-width="1.5"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="30" y="46" font-size="21" letter-spacing="1.4" font-weight="bold" fill="var(--accent)">AGENT SKILLS · BIOLOGICS R&amp;D</text>
+<text x="28" y="111" font-size="47" font-weight="bold" letter-spacing="-1.6" fill="var(--ink)">AgenticPrism</text>
+<text x="30" y="180" font-size="30" fill="var(--sub)">Statistical workflows<tspan x="30" dy="39">with saved evidence.</tspan></text>
+</g>
+<g transform="translate(438 52)"><path d="M3 80H143 M3 18H143" stroke="var(--hair)" stroke-width="1.5" fill="none" stroke-dasharray="3 5"/><path d="M0 80C105 80 68 18 144 18" stroke="var(--dot)" stroke-width="1.5" fill="none" opacity=".48"/><path d="M0 80C95 80 58 18 144 18" stroke="var(--dot)" stroke-width="1.5" fill="none" opacity=".48"/><path d="M0 80C85 80 48 18 144 18" stroke="var(--dot)" stroke-width="1.5" fill="none" opacity=".48"/><path d="M0 80C75 80 38 18 144 18" stroke="var(--dot)" stroke-width="1.5" fill="none" opacity=".48"/><path d="M0 80C108 80 36 18 144 18" stroke="var(--accent)" stroke-width="3.6" fill="none" /><circle cx="10" cy="72.7" r="3.2" fill="var(--accent)" opacity="1"/><circle cx="24" cy="78.3" r="3.2" fill="var(--accent)" opacity="1"/><circle cx="38" cy="78.3" r="3.2" fill="var(--accent)" opacity="1"/><circle cx="52" cy="67" r="3.2" fill="var(--accent)" opacity="1"/><circle cx="66" cy="51.5" r="3.2" fill="var(--accent)" opacity="1"/><circle cx="80" cy="39.2" r="3.2" fill="var(--amber)" opacity="1"/><circle cx="94" cy="23.3" r="3.2" fill="var(--accent)" opacity="1"/><circle cx="108" cy="21.2" r="3.2" fill="var(--accent)" opacity="1"/><circle cx="122" cy="17.8" r="3.2" fill="var(--accent)" opacity="1"/><circle cx="136" cy="22.1" r="3.2" fill="var(--accent)" opacity="1"/></g>
+<path d="M556 231l23-23m-21 0h21v21" fill="none" stroke="var(--accent)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
